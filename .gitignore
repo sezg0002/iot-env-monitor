@@ -1,0 +1,24 @@
+# --- Firmware (PlatformIO) ---
+.pio/
+.vscode/
+firmware/.pio/
+firmware/.vscode/
+firmware/.clangd
+firmware/.ccls-cache/
+firmware/.idea/
+firmware/include/secrets.h
+
+# --- Node.js server ---
+server/node_modules/
+server/data.db
+server/.env
+
+# --- OS / Editor files ---
+.DS_Store
+Thumbs.db
+*.log
+
+# --- Python / Misc (if you use tools locally) ---
+__pycache__/
+*.pyc
+.env/

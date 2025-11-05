@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Environmental Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌍 IoT Environmental Monitoring – M5Stack Core2</h1>
+    <div id="status">Connecting…</div>
+  </header>
+
+  <section class="cards">
+    <div class="card"><h3>Temperature</h3><div id="temp" class="value">-- °C</div></div>
+    <div class="card"><h3>Humidity</h3><div id="hum" class="value">-- %</div></div>
+    <div class="card"><h3>Pressure</h3><div id="pres" class="value">-- hPa</div></div>
+  </section>
+
+  <section class="chart">
+    <canvas id="chart" height="120"></canvas>
+  </section>
+
+  <section class="alerts">
+    <h3>Alerts</h3>
+    <ul id="alerts"></ul>
+  </section>
+
+  <footer>
+    <small>Live data via WebSocket · History via SQLite</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

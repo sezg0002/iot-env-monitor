@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; background: #0b1320; color: #e6edf6; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; background: #0f172a; border-bottom: 1px solid #1f2a44; }
+.cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; padding: 16px; }
+.card { background: #111827; padding: 16px; border-radius: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+.card .value { font-size: 28px; margin-top: 8px; }
+.chart { padding: 0 16px 16px 16px; }
+.alerts { padding: 0 16px 32px 16px; }
+#alerts li { background:#1f2937; margin:8px 0; padding:10px 12px; border-left: 4px solid #ef4444; border-radius: 8px; list-style: none; }
+#status { font-size: 14px; opacity: .8; }
+footer { padding: 8px 16px; opacity: .7; text-align: center; border-top:1px solid #1f2a44;}
+@media (max-width: 800px) {
+  .cards { grid-template-columns: 1fr; }
+}
